@@ -1,94 +1,148 @@
-# 🎬 CineFind - Movie Search App
+# 🎬 CineFind - Movie & TV Show Search App
 
-A simple and beautiful search website for TV shows and series made with **HTML, CSS and JavaScript**.
-It uses the free **TVMaze API** (no API key needed), so it works for everyone.
+CineFind is a responsive web application that helps users discover and search for TV shows and series. Users can explore shows by genre, check ratings, view detailed information, and save their favorite shows.
 
-**Author:** Amina Anarbaeva
-**Group:** SCA-25B
-**University:** College of Ala-Too International University
+The project is built using HTML, CSS, and JavaScript and uses the free TVMaze API to retrieve show information.
 
-## 🔗 Links
+## 🔗 Project Links
 
-| What | Link |
-|------|------|
-| Live website | https://aminoka-play.github.io/CineFind/ |
-| Figma design | https://www.figma.com/design/879c7taAl5Pyh0NZjff2nl/CineFind?node-id=0-1&t=yAUdYjnV638ZuIXx-1 |
-| Presentation | https://canva.link/btiulvgh975ydrn |
+- **Live Website:** https://aminoka-play.github.io/CineFind/
+- **GitHub Repository:** https://github.com/aminoka-play/CineFind
+- **Figma Design:** https://www.figma.com/design/879c7taAl5Pyh0NZjff2nl/CineFind?node-id=0-1
+- **Presentation:** https://canva.link/btiulvgh975ydrn
 
 ## ✨ Features
 
-- 🔍 Search shows by title
-- ⭐ Ratings
-- 🎭 Genre buttons (Drama, Comedy, Action, Crime, Sci-Fi, Thriller, Horror, Romance, Fantasy)
-- ↕️ Sorting: top rated, newest, oldest, A–Z
-- 🃏 Cards with poster, rating, year and genre
-- 📄 Details window: description, rating, date, language, status and link
-- ❤️ Favorites saved in the browser (`localStorage`)
-- 🌙 Dark / light theme
-- 📱 Responsive design (phone, tablet, computer)
-- ⚠️ Messages for loading, empty results and errors
+- **Search:** Find TV shows by title.
+- **Ratings:** View ratings for different shows.
+- **Genre Filter:** Explore shows by Drama, Comedy, Action, Crime, Sci-Fi, Thriller, Horror, Romance, and Fantasy.
+- **Sorting:** Sort shows by top rated, newest, oldest, and alphabetical order (A–Z).
+- **Show Cards:** View posters, ratings, release years, and genres.
+- **Details Window:** Open additional information, including description, rating, release date, language, status, and an external link.
+- **Favorites:** Save favorite shows using browser local storage.
+- **Dark / Light Mode:** Switch between two visual themes.
+- **Responsive Design:** Works on computers, tablets, and mobile devices.
+- **User Feedback:** Displays loading messages, empty search results, and error messages.
 
-## 🛠 Technologies
+## 🛠 Technologies Used
 
-- HTML5
-- CSS3 (Flexbox, Grid, CSS variables)
-- JavaScript (`fetch`, `async/await`, `localStorage`)
-- TVMaze API
-- Google Fonts (Poppins)
+- **HTML5** - Creates the structure of the website.
+- **CSS3** - Handles styling, layout, animations, and responsive design.
+- **JavaScript** - Implements search, filtering, sorting, and interactive features.
+- **TVMaze API** - Provides TV show information and data.
+- **Fetch API** - Sends requests to retrieve data from the API.
+- **LocalStorage** - Saves favorite shows in the browser.
+- **Google Fonts (Poppins)** - Provides typography for the website.
+- **GitHub Pages** - Hosts the website online.
 
-## 🚀 Installation and launch
+## 🚀 Installation and Launch
 
-1. Download the project (`git clone` or ZIP from GitHub):
+You do not need to install any additional libraries or obtain an API key.
 
-   ```bash
-   git clone https://github.com/YOUR_USERNAME/movie-search-app.git
-   cd movie-search-app
-   ```
+### 1. Clone the repository
 
-2. Open `index.html` in your browser (double click). That is all — no installation and **no API key**.
+Open your terminal and run:
 
-   Optional local server:
+```bash
+git clone https://github.com/aminoka-play/CineFind.git
+```
 
-   ```bash
-   python -m http.server 8000
-   ```
-   then open <http://localhost:8000>
+### 2. Open the project folder
 
-## 🌐 Deployment (GitHub Pages)
+```bash
+cd CineFind
+```
 
-1. Push the project to GitHub.
-2. Repository → **Settings → Pages**.
-3. Source: **Deploy from a branch**, branch **main**, folder **/ (root)** → Save.
-4. The site will be available at `https://YOUR_USERNAME.github.io/movie-search-app/`.
+### 3. Run the website
 
-## 🔌 API integration
+Open the `index.html` file in your web browser.
 
-- **API:** TVMaze — `https://api.tvmaze.com` (free, open, no key)
-- **Method:** HTTP GET with `fetch`, answer in JSON
-- **Purpose:** get shows, posters, ratings and descriptions
+You can also open the project in Visual Studio Code and use the Live Server extension.
+
+Alternatively, you can start a local server with Python:
+
+```bash
+python -m http.server 8000
+```
+
+Then open this address in your browser:
+
+http://localhost:8000
+
+## 🔌 API Integration
+
+CineFind uses the **TVMaze API**, a free API that provides information about TV shows.
+
+- API URL: https://api.tvmaze.com
+- API key: Not required.
+- Request method: HTTP GET.
+- Data format: JSON.
+
+### Main API Endpoints
 
 | Purpose | Endpoint |
-|---------|----------|
-| Genre buttons / top rated | `/shows?page=0` (and pages 1, 2) |
+|---|---|
+| Get TV shows | `/shows?page=0` |
 | Search by title | `/search/shows?q=batman` |
 
-```js
-const response = await fetch("https://api.tvmaze.com/search/shows?q=batman");
-const data = await response.json();   // list of { score, show }
+JavaScript uses `fetch()` and `async/await` to retrieve and process API data.
+
+Example:
+
+```javascript
+const response = await fetch(
+  "https://api.tvmaze.com/search/shows?q=batman"
+);
+
+const data = await response.json();
 ```
 
-## 📁 Project structure
+## 📁 Project Structure
 
+```text
+CineFind/
+│
+├── index.html       # Website structure
+├── style.css        # Styles and responsive design
+├── script.js        # JavaScript functionality
+├── logocinema.png   # Website logo
+└── README.md        # Project documentation
 ```
-movie-search-app/
-├── index.html   # page structure
-├── style.css    # design, colors, responsive rules
-├── script.js    # API requests, search, genres, favorites, window, theme
-└── README.md    # this file
-```
+
+## 🌐 Deployment
+
+The project is deployed using **GitHub Pages**.
+
+Live website:
+
+https://aminoka-play.github.io/CineFind/
+
+To deploy the project:
+
+1. Open the GitHub repository.
+2. Go to Settings.
+3. Select Pages.
+4. Choose the `main` branch.
+5. Select the root folder (`/`).
+6. Save the settings.
+
+GitHub Pages automatically publishes the website.
+
+## 👩‍💻 Author
+
+**Amina Anarbaeva**
+
+Group: SCA-25B
+
+College of Ala-Too International University
 
 ## 🙏 Credits
 
-- Data: [TVMaze API](https://www.tvmaze.com/api) (CC BY-SA)
-- Font: [Poppins](https://fonts.google.com/specimen/Poppins)
-- Design: made in Figma by the author
+- **TVMaze API:** Provides TV show information.
+- **Google Fonts:** Poppins font family.
+- **Figma:** Used for the website design.
+- **GitHub Pages:** Website hosting.
+
+---
+
+Made with ❤️ using HTML, CSS, and JavaScript.
