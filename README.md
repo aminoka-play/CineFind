@@ -1,4 +1,4 @@
-# 🎬 CineFind — Movie Search App
+# 🎬 CineFind - Movie Search App
 
 A simple and beautiful search website for TV shows and series made with **HTML, CSS and JavaScript**.
 It uses the free **TVMaze API** (no API key needed), so it works for everyone.
