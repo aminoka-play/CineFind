@@ -12,7 +12,7 @@ It uses the free **TVMaze API** (no API key needed), so it works for everyone.
 | What | Link |
 |------|------|
 | Live website | https://aminoka-play.github.io/CineFind/ |
-| Figma design | _add your Figma link here_ |
+| Figma design | https://www.figma.com/design/879c7taAl5Pyh0NZjff2nl/CineFind?node-id=0-1&t=yAUdYjnV638ZuIXx-1 |
 | Presentation | https://canva.link/btiulvgh975ydrn |
 
 ## ✨ Features
