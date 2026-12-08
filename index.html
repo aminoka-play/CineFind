@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineFind — Search App</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo" id="logo">🎬 Cine<span>Find</span></a>
+
+      <form class="search" id="searchForm">
+        <input type="text" id="searchInput" placeholder="Search for a show..." />
+        <button type="submit" class="btn btn--primary">Search</button>
+      </form>
+
+      <nav class="nav">
+        <button class="btn btn--ghost" id="homeBtn">Home</button>
+        <button class="btn btn--ghost" id="favBtn">♥ Favorites <span class="badge" id="favCount">0</span></button>
+        <button class="btn btn--icon" id="themeBtn">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Hero -->
+    <section class="hero">
+      <h1>Find your next <span>favorite show</span></h1>
+      <p>Search shows and series, read the details and save the ones you love.</p>
+    </section>
+
+    <!-- Genre buttons -->
+    <section class="genres" id="genres"></section>
+
+    <!-- Title + sorting -->
+    <section class="toolbar">
+      <h2 id="sectionTitle">Top rated shows</h2>
+      <select id="sortSelect">
+        <option value="default">Sort: Default</option>
+        <option value="rating">Top rated</option>
+        <option value="new">Newest first</option>
+        <option value="old">Oldest first</option>
+        <option value="az">A – Z</option>
+      </select>
+    </section>
+
+    <!-- Message (loading / empty / error) -->
+    <p class="message" id="message" hidden></p>
+
+    <!-- Movies -->
+    <section class="grid" id="grid"></section>
+  </main>
+
+  <footer class="footer">
+    Amina Anarbaeva · SCA-25B · Ala-Too International University<br />
+    Data: TVMaze API
+  </footer>
+
+  <!-- Movie details window -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal__box">
+      <button class="modal__close" id="modalClose">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
