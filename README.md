@@ -13,7 +13,7 @@ It uses the free **TVMaze API** (no API key needed), so it works for everyone.
 |------|------|
 | Live website | _add your GitHub Pages link here_ |
 | Figma design | _add your Figma link here_ |
-| Presentation | _add your Google Drive link here_ |
+| Presentation https://canva.link/btiulvgh975ydrn
 
 ## ✨ Features
 
