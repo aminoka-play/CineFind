@@ -1,4 +1,4 @@
-**# 🎬 CineFind
+## 🎬 CineFind
 
 CineFind is a responsive website for searching and discovering TV shows. Users can search for shows, explore different genres, view ratings and details, and save their favorite shows.
 
