@@ -1,8 +1,8 @@
-# 🎬 CineFind - Movie & TV Show Search App
+**# 🎬 CineFind
 
-CineFind is a responsive web application that helps users discover and search for TV shows and series. Users can explore shows by genre, check ratings, view detailed information, and save their favorite shows.
+CineFind is a responsive website for searching and discovering TV shows. Users can search for shows, explore different genres, view ratings and details, and save their favorite shows.
 
-The project is built using HTML, CSS, and JavaScript and uses the free TVMaze API to retrieve show information.
+The website is built with HTML, CSS, and JavaScript and uses the free TVMaze API.
 
 ## 🔗 Project Links
 
@@ -13,120 +13,70 @@ The project is built using HTML, CSS, and JavaScript and uses the free TVMaze AP
 
 ## ✨ Features
 
-- **Search:** Find TV shows by title.
-- **Ratings:** View ratings for different shows.
-- **Genre Filter:** Explore shows by Drama, Comedy, Action, Crime, Sci-Fi, Thriller, Horror, Romance, and Fantasy.
-- **Sorting:** Sort shows by top rated, newest, oldest, and alphabetical order (A–Z).
-- **Show Cards:** View posters, ratings, release years, and genres.
-- **Details Window:** Open additional information, including description, rating, release date, language, status, and an external link.
-- **Favorites:** Save favorite shows using browser local storage.
-- **Dark / Light Mode:** Switch between two visual themes.
-- **Responsive Design:** Works on computers, tablets, and mobile devices.
-- **User Feedback:** Displays loading messages, empty search results, and error messages.
+- Search TV shows by title.
+- Explore shows by genre.
+- View ratings, posters, and release dates.
+- Sort shows by rating, date, and name.
+- Open detailed information about each show.
+- Add shows to favorites.
+- Switch between dark and light themes.
+- Responsive design for desktop and mobile devices.
 
 ## 🛠 Technologies Used
 
-- **HTML5** - Creates the structure of the website.
-- **CSS3** - Handles styling, layout, animations, and responsive design.
-- **JavaScript** - Implements search, filtering, sorting, and interactive features.
-- **TVMaze API** - Provides TV show information and data.
-- **Fetch API** - Sends requests to retrieve data from the API.
-- **LocalStorage** - Saves favorite shows in the browser.
-- **Google Fonts (Poppins)** - Provides typography for the website.
-- **GitHub Pages** - Hosts the website online.
+- **HTML5** - Website structure.
+- **CSS3** - Styling and responsive design.
+- **JavaScript** - Website functionality.
+- **TVMaze API** - TV show information.
+- **Fetch API** - Sending requests to TVMaze.
+- **LocalStorage** - Saving favorites and theme preferences.
+- **GitHub Pages** - Website hosting.
 
 ## 🚀 Installation and Launch
 
-You do not need to install any additional libraries or obtain an API key.
-
-### 1. Clone the repository
-
-Open your terminal and run:
+1. Clone the repository:
 
 ```bash
 git clone https://github.com/aminoka-play/CineFind.git
 ```
 
-### 2. Open the project folder
+2. Open the project folder:
 
 ```bash
 cd CineFind
 ```
 
-### 3. Run the website
+3. Open `index.html` in your browser.
 
-Open the `index.html` file in your web browser.
+You can also use the Live Server extension in Visual Studio Code.
 
-You can also open the project in Visual Studio Code and use the Live Server extension.
+## 🔌 API
 
-Alternatively, you can start a local server with Python:
+CineFind uses the **TVMaze API** to retrieve TV show information.
 
-```bash
-python -m http.server 8000
-```
+- **API URL:** https://api.tvmaze.com
+- **API Key:** Not required.
+- **Request Method:** GET
+- **Data Format:** JSON
 
-Then open this address in your browser:
-
-http://localhost:8000
-
-## 🔌 API Integration
-
-CineFind uses the **TVMaze API**, a free API that provides information about TV shows.
-
-- API URL: https://api.tvmaze.com
-- API key: Not required.
-- Request method: HTTP GET.
-- Data format: JSON.
-
-### Main API Endpoints
-
-| Purpose | Endpoint |
-|---|---|
-| Get TV shows | `/shows?page=0` |
-| Search by title | `/search/shows?q=batman` |
-
-JavaScript uses `fetch()` and `async/await` to retrieve and process API data.
-
-Example:
-
-```javascript
-const response = await fetch(
-  "https://api.tvmaze.com/search/shows?q=batman"
-);
-
-const data = await response.json();
-```
+The website uses `fetch()` to send requests and receive show information, including titles, posters, ratings, genres, and descriptions.
 
 ## 📁 Project Structure
 
 ```text
 CineFind/
-│
-├── index.html       # Website structure
-├── style.css        # Styles and responsive design
-├── script.js        # JavaScript functionality
-├── logocinema.png   # Website logo
-└── README.md        # Project documentation
+├── index.html
+├── style.css
+├── script.js
+├── logocinema.png
+└── README.md
 ```
 
 ## 🌐 Deployment
 
-The project is deployed using **GitHub Pages**.
-
-Live website:
+The website is deployed using GitHub Pages:
 
 https://aminoka-play.github.io/CineFind/
-
-To deploy the project:
-
-1. Open the GitHub repository.
-2. Go to Settings.
-3. Select Pages.
-4. Choose the `main` branch.
-5. Select the root folder (`/`).
-6. Save the settings.
-
-GitHub Pages automatically publishes the website.
 
 ## 👩‍💻 Author
 
@@ -136,13 +86,6 @@ Group: SCA-25B
 
 College of Ala-Too International University
 
-## 🙏 Credits
-
-- **TVMaze API:** Provides TV show information.
-- **Google Fonts:** Poppins font family.
-- **Figma:** Used for the website design.
-- **GitHub Pages:** Website hosting.
-
 ---
 
-Made with ❤️ using HTML, CSS, and JavaScript.
+Made with ❤️ using HTML, CSS, and JavaScript.**
